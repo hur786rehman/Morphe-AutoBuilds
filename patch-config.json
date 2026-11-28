@@ -15,6 +15,10 @@
     {
       "app_name": "readera",
       "source": "hxreborn"
+    },
+    {
+      "app_name": "chess",
+      "source": "quwis"
     }
   ]
 }
