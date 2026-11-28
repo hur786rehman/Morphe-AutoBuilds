@@ -19,6 +19,10 @@
     {
       "app_name": "chess",
       "source": "quwis"
+    },
+    {
+      "app_name": "stayfree",
+      "source": "mben"
     }
   ]
 }
