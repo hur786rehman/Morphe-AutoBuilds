@@ -1,4 +1,15 @@
-{
-  "owner": "quwi26",
-  "repo": "Quwis-Patches"
-}
+[
+  {
+    "name": "morphe-patches"
+  },
+  {
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  },
+  {
+    "user": "quwi26",
+    "repo": "Quwis-Patches",
+    "tag": "latest"
+  }
+]
