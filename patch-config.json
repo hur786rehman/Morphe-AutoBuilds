@@ -31,6 +31,10 @@
     {
       "app_name": "samsung-notes",
       "source": "bearinmindcat"
+    },
+    {
+      "app_name": "one-ui-home",
+      "source": "bearinmindcat"
     }
   ]
 }
