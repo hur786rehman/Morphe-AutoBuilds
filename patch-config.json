@@ -35,6 +35,10 @@
     {
       "app_name": "one-ui-home",
       "source": "bearinmindcat"
+    },
+    {
+      "app_name": "sonic-dash",
+      "source": "byehi98"
     }
   ]
 }
