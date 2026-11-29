@@ -27,6 +27,10 @@
     {
       "app_name": "nothing-launcher",
       "source": "bearinmindcat"
+    },
+    {
+      "app_name": "samsung-notes",
+      "source": "bearinmindcat"
     }
   ]
 }
