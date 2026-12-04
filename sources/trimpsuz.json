@@ -1,4 +1,15 @@
-{
-  "user": "Trimpsuz",
-  "repo": "morphe-patches"
-}
+[
+    {
+        "name": "morphe-patches"
+    },
+    {
+        "user": "MorpheApp",
+        "repo": "morphe-cli",
+        "tag": "latest"
+    },
+    {
+        "user": "Trimpsuz",
+        "repo": "morphe-patches",
+        "tag": "latest"
+    }
+]
