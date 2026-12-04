@@ -6,7 +6,7 @@
     },
     {
       "app_name": "ilovepdf",
-      "source": "hxreborn"
+      "source": "quwis"
     },
     {
       "app_name": "athan",
@@ -14,27 +14,15 @@
     },
     {
       "app_name": "readera",
-      "source": "hxreborn"
-    },
-    {
-      "app_name": "chess",
-      "source": "quwis"
-    },
-    {
-      "app_name": "subway-surfers",
       "source": "legendsciber"
     },
     {
-      "app_name": "nothing-launcher",
+      "app_name": "chess",
       "source": "bearinmindcat"
     },
     {
-      "app_name": "samsung-notes",
-      "source": "bearinmindcat"
-    },
-    {
-      "app_name": "one-ui-home",
-      "source": "bearinmindcat"
+      "app_name": "subway-surfers",
+      "source": "byehi98"
     },
     {
       "app_name": "sonic-dash",
@@ -43,6 +31,10 @@
     {
       "app_name": "traffic-racer",
       "source": "byehi98"
+    },
+    {
+      "app_name": "busuu",
+      "source": "trimpsuz"
     }
   ]
 }
