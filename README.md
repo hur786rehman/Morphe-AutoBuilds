@@ -1,60 +1,48 @@
-<div align="center">
+# Morphe-AutoBuilds
 
-# 🔧 Morphe AutoBuilds
+Automated GitHub Actions pipeline that downloads, patches, and signs Android APKs using [Morphe](https://github.com) patches and publishes them directly to GitHub Releases (`latest`) for seamless tracking via [Obtainium](https://github.com).
 
-[![Build Status](https://shields.io)](https://github.com)
-[![Python Version](https://shields.io)](https://python.org)
-[![License](https://shields.io)](LICENSE)
-
-<p align="center">
-  <strong>Automated Morphe Android APK Builds</strong><br>
-  GitHub Actions Powered • Auto-Signed • Obtainium Ready
-</p>
-
-</div>
+> Forked from [RookieEnough/Morphe-AutoBuilds](https://github.com).
 
 ---
 
-## 📱 Configured Apps
+## 📦 Active Patched Apps
 
-All builds are generated automatically via GitHub Actions, signed with the repository keystore (`keystore/public.jks`), and published to the [`latest`](https://github.com) release.
-
-| App | Package Name | Patch Source | Obtainium Regex |
+| App | Package Name | Patch Source | Architecture |
 | :--- | :--- | :--- | :--- |
-| **Quranify** | `com.mchutov.Quranify` | [`hxreborn/morphe-patches`](https://github.com) | `quranify` |
-| **iLovePDF** | `com.ilovepdf.www` | [`hxreborn/morphe-patches`](https://github.com) | `ilovepdf` |
-| **Athan** | `com.athan` | [`hxreborn/morphe-patches`](https://github.com) | `athan` |
-| **ReadEra** | `org.readera` | [`hxreborn/morphe-patches`](https://github.com) | `readera` |
-| **Chess.com** | `com.chess` | [`quwi26/Quwis-Patches`](https://github.com) | `chess` |
-| **Subway Surfers** | `com.kiloo.subwaysurf` | [`legendsciber/morphe-patches`](https://github.com) | `subway-surfers` |
-| **Nothing Launcher** | `com.nothing.launcher` | [`bearinmindcat/morphe-patches`](https://github.com) | `nothing-launcher` |
-| **Samsung Notes** | `com.samsung.android.app.notes` | [`bearinmindcat/morphe-patches`](https://github.com) | `samsung-notes` |
-| **One UI Home** | `com.sec.android.app.launcher` | [`bearinmindcat/morphe-patches`](https://github.com) | `one-ui-home` |
-| **Sonic Dash** | `com.sega.sonicdash` | [`byehi98/okish-morphe-patches`](https://github.com) | `sonic-dash` |
-| **Traffic Racer** | `com.skgames.trafficracer` | [`byehi98/okish-morphe-patches`](https://github.com) | `traffic-racer` |
+| **Quranify** | `com.quranify.app` *(verify)* | `hxreborn` | `universal` |
+| **iLovePDF** | `com.ilovepdf.www` | `quwis` | `universal` |
+| **Athan** | `com.athan` | `hxreborn` | `universal` |
+| **ReadEra** | `org.readera` | `legendsciber` | `universal` |
+| **Chess** | `com.chess` | `bearinmindcat` | `armeabi-v7a` |
+| **Subway Surfers** | `com.kiloo.subwaysurf` | `byehi98` | `universal` |
+| **Sonic Dash** | `com.sega.sonicdash` | `byehi98` | `universal` |
+| **Traffic Racer** | `com.skgames.trafficracer` | `byehi98` | `universal` |
+| **Busuu** | `com.busuu.android.enc` | `trimpsuz` | `universal` |
+
+*(Note: Verify any custom package names against your `apps/` JSON files if needed).*
 
 ---
 
-## 📲 Tracking Updates with Obtainium
+## 📲 How to Install & Auto-Update with Obtainium
 
-Add `https://github.com/hur786rehman/Morphe-AutoBuilds` in **Obtainium** once per app using these settings:
-
-1. **Track only latest release:** `ON`
-2. **Use release asset's date/hash as version** *(under Version Detection)*: `ON`
-3. **Filter links by regex** *(under APK selection)*: Use the matching regex from the table above.
-
-> **Note:** Uninstall any existing Play Store version of an app once before installing the patched APK. All future updates signed by this pipeline will install cleanly over it.
-
----
-
-## 🔄 Build Schedule
-
-* **Automatic on Edit:** Pushing changes to `patch-config.json`, `apps/**`, or `sources/**` triggers a new build immediately.
-* **Daily Schedule:** Runs automatically every day at **06:00 UTC**.
-* **Manual Trigger:** Can be started anytime under **Actions → Auto Build and Release Morphe → Run workflow**.
+1. **Uninstall any stock/Play Store version** of the app first (builds are signed with this repository's static `keystore/public.jks`; all future updates will install cleanly over each other).
+2. Open **Obtainium** and tap **Add App**.
+3. Enter the repository URL:
+   ```text
+   https://github.com
+   ```
+4. Configure the following settings:
+   - **Track only latest release:** `ON`
+   - **Use release asset's date/hash as version:** `ON`
+   - **Filter Release Titles / Asset Links by Regular Expression:** Enter the exact app slug (e.g., `busuu`, `chess`, `quranify`, `subway-surfers`, etc.).
+5. Tap **Add** and install the APK.
 
 ---
 
-## ⚠️ Disclaimer
+## ⚙️ Build Schedule & Automation
 
-This repository contains no pre-compiled binaries or copyrighted media. All build workflows are automated for personal and educational use, forked from [`RookieEnough/Morphe-AutoBuilds`](https://github.com).
+- **Daily Schedule:** Runs automatically every day at **6:00 AM UTC**.
+- **On Push:** Automatically builds whenever `patch-config.json`, `apps/**`, or `sources/**` are updated.
+- **Manual Trigger:** Can be run anytime via **Actions → Patch APKs → Run workflow**.
+- **Release Target:** All signed APKs are uploaded to the [`latest`](https://github.com/releases/tag/latest) release tag.
